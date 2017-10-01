@@ -1,5 +1,4 @@
-# Usage of SPANG
-## Basic options
+# Basic options
 Search triples by specifying the subject
 ```
 spang uniprot -S tax:511145
@@ -21,7 +20,7 @@ Search by specifying the object
 spang uniprot -O tax:511145 -a
 ```
 
-## Other options
+# Other options
 Get the list of graphs
 ```
 spang mbgd -G
@@ -42,7 +41,7 @@ Make inference by specifying a rule set (only for Virtuoso)
 ```
 spang mbgd -S tax:511145 -P rsfs:label -i ontologies -a
 ```
-## SPARQL library on the Web
+# SPARQL library on the Web
 ```
 spang mbgd mbgdl:get_ortholog K9Z723
 ```
