@@ -45,7 +45,7 @@ spang mbgd -S tax:511145 -P rsfs:label -i ontologies -a
 ```
 spang mbgd mbgdl:get_ortholog K9Z723
 ```
-## User-defined settings
+# User-defined settings
 Users can additionally define user-defined settings as follows.
 ```
 cd ~
