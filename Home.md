@@ -1,4 +1,5 @@
-# Basic options
+# Usage of SPANG
+## Basic options
 Search triples by specifying the subject
 ```
 spang uniprot -S tax:511145
@@ -20,7 +21,7 @@ Search by specifying the object
 spang uniprot -O tax:511145 -a
 ```
 
-# Other options
+## Other options
 Get the list of graphs
 ```
 spang mbgd -G
@@ -41,29 +42,30 @@ Make inference by specifying a rule set (only for Virtuoso)
 ```
 spang mbgd -S tax:511145 -P rsfs:label -i ontologies -a
 ```
-# Using SPARQL library on the Web
+## SPARQL library on the Web
 ```
 spang mbgd mbgdl:get_ortholog K9Z723
 ```
-# User-specific settings
-Users can additionally define the user-specific settings as follows.
+## User-defined settings
+Users can additionally define user-defined settings as follows.
 ```
 cd ~
 mkdir .spang
-mkdir .spang/template
 vi .spang/endpoints
 vi .spang/prefix
+mkdir .spang/template
 vi .spang/template/example.rq
-The user-specific settings overwrites the system-wide settings.
 ```
-Endpoint aliases
+User-defined settings overwrites the system-wide settings.
+
+### Aliases of endpoints
 - (system-wide settings) spang-\*.\*.\*/etc/endpoints
-- (user-specific settings) ~/.spang/endpoints
+- (user-defined settings) ~/.spang/endpoints
 
-Prefix declarations
+### Prefix declarations
 - (system-wide settings) spang-\*.\*.\*/etc/prefix
-- (user-specific settings) ~/.spang/prefix
+- (user-defined settings) ~/.spang/prefix
 
-SPARQL library
+### SPARQL library
 - (system-wide library) spang-\*.\*.\*/etc/template/\*
-- (user-specific library) ~/.spang/template/\*
+- (user-defined library) ~/.spang/template/\*
