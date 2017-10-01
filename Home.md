@@ -45,9 +45,7 @@ spang mbgd -S tax:511145 -P rsfs:label -i ontologies -a
 ```
 spang mbgd mbgdl:get_ortholog K9Z723
 ```
-# Settings
-The system-wide settings are included in the SPANG package.
-
+# User-specific settings
 Users can additionally define the user-specific settings as follows.
 ```
 cd ~
@@ -58,7 +56,7 @@ vi .spang/prefix
 vi .spang/template/example.rq
 The user-specific settings overwrites the system-wide settings.
 ```
-Endpoint nicknames
+Endpoint aliases
 - (system-wide settings) spang-\*.\*.\*/etc/endpoints
 - (user-specific settings) ~/.spang/endpoints
 
