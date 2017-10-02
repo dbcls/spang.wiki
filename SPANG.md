@@ -41,7 +41,8 @@ Make inference by specifying a rule set (only for Virtuoso)
 ```
 spang mbgd -S tax:511145 -P rsfs:label -i ontologies -a
 ```
-# SPARQL library on the Web
+# SPARQL Library
+Call SPARQL libraries available on the Web
 ```
 spang mbgd mbgdl:get_ortholog K9Z723
 ```
