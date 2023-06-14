@@ -6,7 +6,7 @@ $ spang endpoint -G
 LWP will support https URLs if the LWP::Protocol::https module
 is installed.
 ```
-=> `cpanm` を使ってインストールする。
+=> `cpanm` 等を使って、Perlモジュールをインストールする。
 ```
 $ cpanm LWP::Protocol::https
 ```
