@@ -1,4 +1,4 @@
-`LWP::Protocol::https` がないために、エラーになることがある。
+`LWP::Protocol::https` がないため、エラーになることがある。
 ```
 $ spang endpoint -G
 501 Protocol scheme 'https' is not supported (LWP::Protocol::https not installed)
